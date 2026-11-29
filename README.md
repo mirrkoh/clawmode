@@ -2,6 +2,8 @@
 
 ClawMode is an unofficial Windows tray utility for the MSI Claw 8 AI+. Press the front-left MSI button to switch between Desktop and Gamepad modes without opening MSI Center M. On the tested device, the controller lights show blue in Desktop mode and green in Gamepad mode.
 
+I built ClawMode because I found it frustrating to open MSI Center M just to switch controller modes. I wanted to press a button, switch modes, and get back to what I was doing.
+
 ## Download and run
 
 1. Open [Releases](https://github.com/mirrkoh/clawmode/releases) and download `ClawMode-v0.1.0-win-x64.zip` from **Assets**.
@@ -30,6 +32,14 @@ To turn off automatic startup, disable the ClawMode task you created. To remove 
 - Windows HID APIs provide the controller interface. MSI Foundation Service was present during testing, so operation with that service stopped or absent remains unverified.
 - The app stores diagnostic text files and lighting backups in its own folder. Keep these local if you report an issue, or review them for device details before sharing them.
 
+### Hardware links
+
+[Official MSI product specifications](https://www.msi.com/Handheld/Claw-8-AI-Plus-Polar-Tempest-Edition-A2VMX/Specification)
+
+**Amazon affiliate links** · 🇮🇹 [Italy](https://link.amazon/B0eSy06Mt) · 🇬🇧 [UK](https://link.amazon/B07Tw74Hd) · 🇺🇸 [US](https://link.amazon/B0c2lx3Ip)
+
+If you were already planning to buy one, a qualifying purchase through one of these links is an optional way to thank me for ClawMode. As an Amazon Associate I earn from qualifying purchases.
+
 ## Build from source
 
 On Windows x64, run the build script in PowerShell from the project folder:
@@ -39,6 +49,10 @@ On Windows x64, run the build script in PowerShell from the project folder:
 ```
 
 The script uses the Windows .NET Framework C# compiler and generates `ClawModeTray.exe` and `ClawMode.exe`. The optional command-line utility accepts `status`, `toggle`, `desktop`, `gamepad`, and `stop`, among other diagnostic commands.
+
+## Possible future updates
+
+When I have time, I'd like to add screenshots, more settings, and more control over the lighting.
 
 ## License and references
 
