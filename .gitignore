@@ -1,0 +1,10 @@
+*.exe
+*.pdb
+*.zip
+/last-result.txt
+/physical-button.txt
+/led-backup-*.bin
+/led-read-profile.bin
+/analysis/
+/.vs/
+/.DS_Store
